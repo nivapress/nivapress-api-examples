@@ -5,6 +5,6 @@ const res = await fetch('https://chat.nivapress.com/api/v1/messages', {
     'Content-Type': 'application/json',
     'Accept': 'application/json',
   },
-  body: JSON.stringify({ to: '919876543210', message: 'Hello from NivaPress API!' }),
+  body: JSON.stringify({ to: '919876543210', text: 'Hello from NivaPress API!', type: 'text' }),
 });
 console.log(await res.json());
