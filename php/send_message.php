@@ -11,7 +11,8 @@ curl_setopt_array($ch, [
     ],
     CURLOPT_POSTFIELDS => json_encode([
         'to' => '919876543210',
-        'message' => 'Hello from NivaPress API!',
+        'text' => 'Hello from NivaPress API!',
+        'type' => 'text',
     ]),
 ]);
 echo curl_exec($ch);
